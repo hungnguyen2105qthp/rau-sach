@@ -5077,7 +5077,7 @@ function Section9() {
 function Heading46() {
   return (
     <div className="absolute h-[28px] left-0 top-0 w-[384px]" data-name="Heading 3">
-      <p className="absolute font-['Inter:Bold',sans-serif] font-bold leading-[28px] left-0 not-italic text-[18px] text-white top-[-1px] whitespace-nowrap">Hộ Kinh Doanh Ông Vũ Đức Hạnh</p>
+      <p className="absolute font-['Inter:Bold',sans-serif] font-bold leading-[28px] left-0 not-italic text-[18px] text-white top-[-1px] whitespace-nowrap">Hộ Kinh Doanh Vũ Đức Hạnh</p>
     </div>
   );
 }
@@ -5132,8 +5132,8 @@ function Paragraph149() {
   return (
     <div className="absolute h-[40px] left-0 top-[88px] w-[384px]" data-name="Paragraph">
       <p className="absolute font-['Inter:Bold',sans-serif] font-bold leading-[0] left-0 not-italic text-[#dcfce7] text-[0px] top-[-1px] w-[335px]">
-        <span className="leading-[20px] text-[14px]">Địa điểm sản xuất:</span>
-        <span className="font-['Inter:Regular',sans-serif] font-normal leading-[20px] text-[14px]">{` Thôn 1, Xã Chính Mỹ, Huyện Thủy Nguyên, Thành phố Hải Phòng`}</span>
+        <span className="leading-[20px] text-[14px]">Address:</span>
+        <span className="font-['Inter:Regular',sans-serif] font-normal leading-[20px] text-[14px]">{` Thôn 1, Xã Chính Mĩ, Huyện Thủy Nguyên, Thành phố Hải Phòng (Tổ dân phố Chính Mĩ 1, Thành phố Hải Phòng)`}</span>
       </p>
     </div>
   );
@@ -5191,7 +5191,7 @@ function Container121() {
   return (
     <div className="content-stretch flex h-[45px] items-start pt-[25px] relative shrink-0 w-full" data-name="Container">
       <div aria-hidden="true" className="absolute border-[#008236] border-solid border-t inset-0 pointer-events-none" />
-      <p className="flex-[1_0_0] font-['Inter:Regular',sans-serif] font-normal leading-[20px] min-h-px min-w-px not-italic relative text-[#dcfce7] text-[14px] text-center">© 2026 Hộ Kinh Doanh Ông Vũ Đức Hạnh. Tất cả quyền được bảo lưu.</p>
+      <p className="flex-[1_0_0] font-['Inter:Regular',sans-serif] font-normal leading-[20px] min-h-px min-w-px not-italic relative text-[#dcfce7] text-[14px] text-center">© 2026 Hộ Kinh Doanh Vũ Đức Hạnh. Tất cả quyền được bảo lưu.</p>
     </div>
   );
 }

@@ -122,7 +122,7 @@ export default function Layout() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div>
-              <h3 className="font-bold text-lg mb-3">Hộ Kinh Doanh Ông Vũ Đức Hạnh</h3>
+              <h3 className="font-bold text-lg mb-3">Hộ Kinh Doanh Vũ Đức Hạnh</h3>
               <p className="text-green-100 text-sm">
                 Sản xuất rau an toàn theo tiêu chuẩn VietGAP
               </p>
@@ -137,7 +137,10 @@ export default function Layout() {
                 <strong>Trụ sở:</strong> Thôn 4, Xã Quảng Thành, Huyện Thủy Nguyên, Thành phố Hải Phòng (Tổ dân phố Quảng Thanh 4, phường Lê Ích Mộc, TP Hải Phòng)
               </p>
               <p className="text-green-100 text-sm mt-2">
-                <strong>Địa điểm sản xuất:</strong> Thôn 1, Xã Chính Mỹ, Huyện Thủy Nguyên, Thành phố Hải Phòng (Tổ dân phố Quảng Thanh 4, phường Lê Ích Mộc, TP Hải Phòng)
+                <strong>Địa điểm sản xuất:</strong> Thôn 1, Xã Chính Mĩ, Huyện Thủy Nguyên, Thành phố Hải Phòng (Tổ dân phố Chính Mĩ 1, Thành phố Hải Phòng)
+              </p>
+              <p className="text-green-100 text-sm mt-2">
+                <strong>Điện thoại:</strong> 0985896728
               </p>
             </div>
             <div>
@@ -151,7 +154,7 @@ export default function Layout() {
             </div>
           </div>
           <div className="border-t border-green-700 mt-6 pt-6 text-center text-green-100 text-sm">
-            © 2026 Hộ Kinh Doanh Ông Vũ Đức Hạnh. Tất cả quyền được bảo lưu.
+            © 2026 Hộ Kinh Doanh Vũ Đức Hạnh. Tất cả quyền được bảo lưu.
           </div>
         </div>
       </footer>
