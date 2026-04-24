@@ -180,9 +180,6 @@ export default function Products() {
                         </p>
                         <div className="flex items-center justify-between pt-3 border-t border-gray-100">
                           <div>
-                            <p className="text-xl font-bold text-green-700">
-                              {product.price.toLocaleString('vi-VN')}đ
-                            </p>
                             <p className="text-xs text-gray-500">
                               {product.unit || 'kg'}
                             </p>

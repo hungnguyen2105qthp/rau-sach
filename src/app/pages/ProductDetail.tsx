@@ -202,28 +202,7 @@ export default function ProductDetail() {
                 {product.description}
               </motion.p>
 
-              {/* Price Display */}
-              <motion.div 
-                initial={{ opacity: 0, scale: 0.9 }}
-                animate={{ opacity: 1, scale: 1 }}
-                transition={{ delay: 0.7 }}
-                className="bg-green-50 border-2 border-green-200 rounded-lg p-4 mb-6"
-              >
-                <div className="flex items-center justify-between">
-                  <div>
-                    <p className="text-sm text-gray-600 mb-1">Giá bán</p>
-                    <p className="text-3xl font-bold text-green-700">
-                      {product.price.toLocaleString('vi-VN')}đ
-                    </p>
-                  </div>
-                  <div className="text-right">
-                    <p className="text-sm text-gray-600">Đơn vị</p>
-                    <p className="text-xl font-semibold text-gray-700">
-                      {product.unit || 'kg'}
-                    </p>
-                  </div>
-                </div>
-              </motion.div>
+
 
               {/* Additional Info */}
               <motion.div 
