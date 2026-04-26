@@ -626,24 +626,6 @@ export const products: Product[] = [
     storage: "Bảo quản trong ngăn mát tủ lạnh 1-2 tuần"
   },
   {
-    id: "cam-sanh",
-    name: "Cam Sành",
-    category: "Hoa Quả",
-    unit: "kg",
-    image: "https://images.unsplash.com/photo-1609213129856-ac2379355bb5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxvcmFuZ2UlMjB0cmVlJTIwZnJ1aXQlMjBmYXJtfGVufDF8fHx8MTc3NTY2MjI5NHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
-    description: "Cam sành ngọt chua vừa, giàu vitamin C",
-    growingMethod: "Cam sành được trồng trong đất tơi xốp, có độ pH phù hợp. Cần chăm sóc kỹ lưỡng, tưới nước đều đặn và bón phân hữu cơ. Thu hoạch khi quả chín vàng tự nhiên.",
-    selectionCriteria: "Chọn quả cam có màu vàng cam đều, vỏ mỏng, nặng tay. Khi ấn nhẹ quả hơi mềm là dấu hiệu chín. Tránh chọn cam có vỏ dày, nhăn hay có vết thối.",
-    benefits: [
-      "Giàu vitamin C tăng cường miễn dịch",
-      "Chống oxy hóa và chống lo hóa",
-      "Tốt cho da và mắt",
-      "Hỗ trợ tiêu hóa"
-    ],
-    season: "Tháng 10 - tháng 3",
-    storage: "Bảo quản nơi thoáng mát hoặc ngăn mát tủ lạnh 1-2 tuần"
-  },
-  {
     id: "bot-san-day",
     name: "Bột Sắn Dây Nhà Làm",
     category: "Sản Phẩm Chế Biến",
